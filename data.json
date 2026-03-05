@@ -1,0 +1,124 @@
+{
+  "campagnes": [
+    {
+      "id": "83654254",
+      "nom": "Lancement Été 2024",
+      "canal": "Email",
+      "budget": 2500.0,
+      "date_debut": "2024-06-01",
+      "date_fin": "2024-08-31",
+      "objectif": "Ventes +20%",
+      "statut": "Terminée",
+      "date_creation": "2026-03-05 17:24"
+    },
+    {
+      "id": "7f8f4630",
+      "nom": "Black Friday Google Ads",
+      "canal": "SEA / Google Ads",
+      "budget": 5000.0,
+      "date_debut": "2024-11-20",
+      "date_fin": "2024-11-30",
+      "objectif": "Max conversions",
+      "statut": "Terminée",
+      "date_creation": "2026-03-05 17:24"
+    },
+    {
+      "id": "5b5dab40",
+      "nom": "Awareness Instagram Q1",
+      "canal": "Réseaux Sociaux",
+      "budget": 1200.0,
+      "date_debut": "2025-01-01",
+      "date_fin": "2025-03-31",
+      "objectif": "50K impressions",
+      "statut": "Active",
+      "date_creation": "2026-03-05 17:24"
+    },
+    {
+      "id": "a3f309e7",
+      "nom": "Retargeting Clients",
+      "canal": "Affiliation",
+      "budget": 800.0,
+      "date_debut": "2025-02-01",
+      "date_fin": "2025-04-30",
+      "objectif": "ROI > 300%",
+      "statut": "Active",
+      "date_creation": "2026-03-05 17:24"
+    },
+    {
+      "id": "75367e81",
+      "nom": "Solde printemps 2026",
+      "canal": "Email",
+      "budget": 2000.0,
+      "date_debut": "2026-01-03",
+      "date_fin": "2026-01-05",
+      "objectif": "Augmenter les ventes de 15%",
+      "statut": "Brouillon",
+      "date_creation": "2026-03-05 17:35"
+    }
+  ],
+  "kpis": [
+    {
+      "id": "8720a4ad",
+      "campagne_id": "83654254",
+      "type_kpi": "Impressions",
+      "valeur": 45000.0,
+      "periode": "Semaine 1"
+    },
+    {
+      "id": "cddf9442",
+      "campagne_id": "83654254",
+      "type_kpi": "Clics",
+      "valeur": 3200.0,
+      "periode": "Semaine 1"
+    },
+    {
+      "id": "d06c395f",
+      "campagne_id": "83654254",
+      "type_kpi": "CTR (%)",
+      "valeur": 7.1,
+      "periode": "Semaine 1"
+    },
+    {
+      "id": "701bc1bb",
+      "campagne_id": "7f8f4630",
+      "type_kpi": "Conversions",
+      "valeur": 890.0,
+      "periode": "Black Friday"
+    },
+    {
+      "id": "a3a597b3",
+      "campagne_id": "7f8f4630",
+      "type_kpi": "ROI (%)",
+      "valeur": 420.0,
+      "periode": "Black Friday"
+    },
+    {
+      "id": "504f76b6",
+      "campagne_id": "5b5dab40",
+      "type_kpi": "Impressions",
+      "valeur": 18000.0,
+      "periode": "Janvier"
+    },
+    {
+      "id": "20e22d5b",
+      "campagne_id": "5b5dab40",
+      "type_kpi": "Clics",
+      "valeur": 540.0,
+      "periode": "Janvier"
+    },
+    {
+      "id": "95804797",
+      "campagne_id": "a3f309e7",
+      "type_kpi": "Conversions",
+      "valeur": 120.0,
+      "periode": "Février"
+    },
+    {
+      "id": "97b0a8b8",
+      "campagne_id": "a3f309e7",
+      "type_kpi": "ROI (%)",
+      "valeur": 280.0,
+      "periode": "Février"
+    }
+  ]
+}
